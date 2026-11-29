@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "11/29 09:20",
+ "updated": "11/29 09:25",
  "races": [
   {
    "jcd": "14",
@@ -1115,66 +1115,66 @@
    "race_type": "3ライズ戦",
    "wind_m": 4,
    "wave_cm": 4,
-   "fetched": "09:20",
+   "fetched": "09:25",
    "boats": [
     {
      "waku": 1,
      "name": "茶谷信次",
      "cls": "A2",
-     "prob": 0.4921,
-     "odds": 1.2,
-     "ev": 0.591,
-     "exhibit": null,
+     "prob": 0.5181,
+     "odds": 1.6,
+     "ev": 0.829,
+     "exhibit": 6.7,
      "tag": ""
     },
     {
      "waku": 2,
      "name": "小林基樹",
      "cls": "B1",
-     "prob": 0.0604,
+     "prob": 0.0366,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": null,
+     "exhibit": 6.72,
      "tag": ""
     },
     {
      "waku": 3,
      "name": "香川颯太",
      "cls": "B1",
-     "prob": 0.1057,
-     "odds": 3.7,
-     "ev": 0.391,
-     "exhibit": null,
+     "prob": 0.2839,
+     "odds": 2.4,
+     "ev": 0.681,
+     "exhibit": 6.58,
      "tag": ""
     },
     {
      "waku": 4,
      "name": "大西隆洋",
      "cls": "B1",
-     "prob": 0.0556,
+     "prob": 0.0141,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": null,
+     "exhibit": 6.78,
      "tag": ""
     },
     {
      "waku": 5,
      "name": "高橋竜矢",
      "cls": "A1",
-     "prob": 0.237,
-     "odds": 3.7,
-     "ev": 0.877,
-     "exhibit": null,
+     "prob": 0.1234,
+     "odds": 3.2,
+     "ev": 0.395,
+     "exhibit": 6.74,
      "tag": ""
     },
     {
      "waku": 6,
      "name": "大場広孝",
      "cls": "B1",
-     "prob": 0.0492,
+     "prob": 0.0238,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": null,
+     "exhibit": 6.67,
      "tag": ""
     }
    ]
@@ -1189,7 +1189,7 @@
    "race_type": "決めトク一般",
    "wind_m": 4,
    "wave_cm": 4,
-   "fetched": "09:20",
+   "fetched": "09:25",
    "boats": [
     {
      "waku": 1,
