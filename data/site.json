@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "11/29 20:55",
+ "updated": "11/29 21:00",
  "races": [
   {
    "jcd": "14",
@@ -27224,6 +27224,95 @@
      "mp": 0.0108,
      "mev": 0.217,
      "mkt": false
+    }
+   ]
+  },
+  {
+   "jcd": "19",
+   "place": "下関",
+   "rno": 9,
+   "t3": [],
+   "sets": [],
+   "deadline": "21:25",
+   "race_type": "予選",
+   "wind_m": 1,
+   "wave_cm": 1,
+   "fetched": "21:00",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "北山康介",
+     "cls": "A2",
+     "prob": 0.913,
+     "odds": 1.3,
+     "ev": 1.187,
+     "exhibit": null,
+     "tag": "sub",
+     "mp": 0.6124,
+     "mev": 0.814,
+     "mkt": false
+    },
+    {
+     "waku": 2,
+     "name": "宇留田翔",
+     "cls": "A2",
+     "prob": 0.0204,
+     "odds": 4.6,
+     "ev": 0.094,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.1069,
+     "mev": 0.502,
+     "mkt": false
+    },
+    {
+     "waku": 3,
+     "name": "柳瀬幹太",
+     "cls": "B1",
+     "prob": 0.0113,
+     "odds": 6.2,
+     "ev": 0.07,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0922,
+     "mev": 0.584,
+     "mkt": false
+    },
+    {
+     "waku": 4,
+     "name": "永田義紘",
+     "cls": "B1",
+     "prob": 0.0143,
+     "odds": 6.2,
+     "ev": 0.088,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0754,
+     "mev": 0.478,
+     "mkt": false
+    },
+    {
+     "waku": 5,
+     "name": "桑島和宏",
+     "cls": "A2",
+     "prob": 0.0332,
+     "odds": 18.7,
+     "ev": 0.621,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0769,
+     "mev": 1.47,
+     "mkt": true
+    },
+    {
+     "waku": 6,
+     "name": "木山誠一",
+     "cls": "B1",
+     "prob": 0.0079,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
     }
    ]
   }
