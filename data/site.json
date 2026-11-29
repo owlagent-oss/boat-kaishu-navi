@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "11/29 18:40",
+ "updated": "11/29 18:45",
  "races": [
   {
    "jcd": "14",
@@ -24428,7 +24428,7 @@
    "race_type": "予選特賞",
    "wind_m": 2,
    "wave_cm": 1,
-   "fetched": "18:40",
+   "fetched": "18:45",
    "boats": [
     {
      "waku": 1,
@@ -24445,8 +24445,8 @@
      "name": "岡部大輔",
      "cls": "B1",
      "prob": 0.0926,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 9.3,
+     "ev": 0.862,
      "exhibit": 6.71,
      "tag": ""
     },
@@ -24465,8 +24465,8 @@
      "name": "小澤和也",
      "cls": "B1",
      "prob": 0.0285,
-     "odds": 16.5,
-     "ev": 0.47,
+     "odds": 18.7,
+     "ev": 0.532,
      "exhibit": 6.8,
      "tag": ""
     },
@@ -24485,8 +24485,8 @@
      "name": "池永太",
      "cls": "A1",
      "prob": 0.1125,
-     "odds": 5.5,
-     "ev": 0.619,
+     "odds": 6.2,
+     "ev": 0.697,
      "exhibit": 6.73,
      "tag": ""
     }
@@ -24502,66 +24502,66 @@
    "race_type": "予選特賞",
    "wind_m": 9,
    "wave_cm": 8,
-   "fetched": "18:40",
+   "fetched": "18:45",
    "boats": [
     {
      "waku": 1,
      "name": "伊藤喜智",
      "cls": "A2",
-     "prob": 0.2893,
+     "prob": 0.3288,
      "odds": 1.6,
-     "ev": 0.463,
-     "exhibit": null,
+     "ev": 0.526,
+     "exhibit": 6.86,
      "tag": ""
     },
     {
      "waku": 2,
      "name": "前沢丈史",
      "cls": "A1",
-     "prob": 0.0974,
+     "prob": 0.1862,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": null,
+     "exhibit": 7.07,
      "tag": ""
     },
     {
      "waku": 3,
      "name": "前田光昭",
      "cls": "B1",
-     "prob": 0.0503,
+     "prob": 0.0589,
      "odds": 2.2,
-     "ev": 0.111,
-     "exhibit": null,
+     "ev": 0.13,
+     "exhibit": 7.0,
      "tag": ""
     },
     {
      "waku": 4,
      "name": "土屋太朗",
      "cls": "B1",
-     "prob": 0.0882,
+     "prob": 0.0724,
      "odds": 6.7,
-     "ev": 0.591,
-     "exhibit": null,
+     "ev": 0.485,
+     "exhibit": 6.96,
      "tag": ""
     },
     {
      "waku": 5,
      "name": "柘植政浩",
      "cls": "A2",
-     "prob": 0.1151,
+     "prob": 0.1183,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": null,
+     "exhibit": 6.87,
      "tag": ""
     },
     {
      "waku": 6,
      "name": "権藤俊光",
      "cls": "A1",
-     "prob": 0.3598,
+     "prob": 0.2353,
      "odds": 6.7,
-     "ev": 2.411,
-     "exhibit": null,
+     "ev": 1.577,
+     "exhibit": 6.84,
      "tag": ""
     }
    ]
@@ -24576,7 +24576,7 @@
    "race_type": "予選",
    "wind_m": 0,
    "wave_cm": 1,
-   "fetched": "18:40",
+   "fetched": "18:45",
    "boats": [
     {
      "waku": 1,
@@ -24633,6 +24633,80 @@
      "name": "藤原駿",
      "cls": "B2",
      "prob": 0.0161,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "20",
+   "place": "若松",
+   "rno": 9,
+   "t3": [],
+   "sets": [],
+   "deadline": "19:07",
+   "race_type": "一般特選",
+   "wind_m": 1,
+   "wave_cm": 1,
+   "fetched": "18:45",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "藤山翔大",
+     "cls": "A2",
+     "prob": 0.5311,
+     "odds": 1.8,
+     "ev": 0.956,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "藤田康生",
+     "cls": "B1",
+     "prob": 0.0619,
+     "odds": 1.5,
+     "ev": 0.093,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "桑原将光",
+     "cls": "A2",
+     "prob": 0.0845,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "杉山貴博",
+     "cls": "A2",
+     "prob": 0.2272,
+     "odds": 9.0,
+     "ev": 2.045,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "宇土泰就",
+     "cls": "B1",
+     "prob": 0.0568,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "竹田広樹",
+     "cls": "B1",
+     "prob": 0.0385,
      "odds": 0.0,
      "ev": 0.0,
      "exhibit": null,
