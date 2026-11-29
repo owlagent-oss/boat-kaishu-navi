@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "11/29 21:30",
+ "updated": "11/29 21:35",
  "races": [
   {
    "jcd": "14",
@@ -27329,7 +27329,7 @@
    "race_type": "予選特賞",
    "wind_m": 1,
    "wave_cm": 1,
-   "fetched": "21:30",
+   "fetched": "21:35",
    "boats": [
     {
      "waku": 1,
