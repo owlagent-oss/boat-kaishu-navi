@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "11/29 21:55",
+ "updated": "11/29 22:00",
  "races": [
   {
    "jcd": "14",
@@ -27445,15 +27445,15 @@
    "race_type": "予選特選",
    "wind_m": 1,
    "wave_cm": 1,
-   "fetched": "21:55",
+   "fetched": "22:00",
    "boats": [
     {
      "waku": 1,
      "name": "益田啓司",
      "cls": "A1",
      "prob": 0.8239,
-     "odds": 1.0,
-     "ev": 0.824,
+     "odds": 1.1,
+     "ev": 0.906,
      "exhibit": null,
      "tag": ""
     },
@@ -27462,8 +27462,8 @@
      "name": "松田憲幸",
      "cls": "B2",
      "prob": 0.0332,
-     "odds": 31.5,
-     "ev": 1.045,
+     "odds": 5.8,
+     "ev": 0.192,
      "exhibit": null,
      "tag": ""
     },
@@ -27472,8 +27472,8 @@
      "name": "佐藤航",
      "cls": "A1",
      "prob": 0.0314,
-     "odds": 3.5,
-     "ev": 0.11,
+     "odds": 3.9,
+     "ev": 0.122,
      "exhibit": null,
      "tag": ""
     },
