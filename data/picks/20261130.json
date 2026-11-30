@@ -1196,43 +1196,117 @@
   "race_type": "予選",
   "wind_m": 1,
   "wave_cm": 1,
-  "fetched": "10:00",
+  "fetched": "10:05",
   "boats": [
    {
     "waku": 1,
     "name": "中村紋夕",
     "cls": "B1",
-    "prob": 0.2556,
+    "prob": 0.1896,
     "odds": 1.2,
-    "ev": 0.307,
-    "exhibit": null,
+    "ev": 0.228,
+    "exhibit": 6.77,
     "tag": ""
    },
    {
     "waku": 2,
     "name": "溝口海義",
     "cls": "A1",
-    "prob": 0.4568,
+    "prob": 0.4729,
     "odds": 3.7,
-    "ev": 1.69,
-    "exhibit": null,
+    "ev": 1.75,
+    "exhibit": 6.74,
     "tag": ""
    },
    {
     "waku": 3,
     "name": "水原慎",
     "cls": "B1",
-    "prob": 0.0714,
+    "prob": 0.074,
     "odds": 3.7,
-    "ev": 0.264,
-    "exhibit": null,
+    "ev": 0.274,
+    "exhibit": 6.79,
     "tag": ""
    },
    {
     "waku": 4,
     "name": "岡瀬正人",
     "cls": "A2",
-    "prob": 0.1643,
+    "prob": 0.242,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": 6.68,
+    "tag": ""
+   },
+   {
+    "waku": 5,
+    "name": "中井海仁",
+    "cls": "B2",
+    "prob": 0.0039,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": 6.72,
+    "tag": ""
+   },
+   {
+    "waku": 6,
+    "name": "新田芳美",
+    "cls": "B1",
+    "prob": 0.0176,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": 6.78,
+    "tag": ""
+   }
+  ]
+ },
+ "05-01": {
+  "jcd": "05",
+  "place": "多摩川",
+  "rno": 1,
+  "t3": [],
+  "sets": [],
+  "deadline": "10:30",
+  "race_type": "予選",
+  "wind_m": 2,
+  "wave_cm": 2,
+  "fetched": "10:05",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "立具敬司",
+    "cls": "B2",
+    "prob": 0.3875,
+    "odds": 1.5,
+    "ev": 0.581,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 2,
+    "name": "渡邊哲也",
+    "cls": "B1",
+    "prob": 0.0551,
+    "odds": 4.5,
+    "ev": 0.248,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 3,
+    "name": "前川守嗣",
+    "cls": "B1",
+    "prob": 0.1792,
+    "odds": 4.5,
+    "ev": 0.806,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 4,
+    "name": "高濱芳久",
+    "cls": "B1",
+    "prob": 0.0789,
     "odds": 0.0,
     "ev": 0.0,
     "exhibit": null,
@@ -1240,9 +1314,9 @@
    },
    {
     "waku": 5,
-    "name": "中井海仁",
-    "cls": "B2",
-    "prob": 0.0145,
+    "name": "中嶋達也",
+    "cls": "B1",
+    "prob": 0.0687,
     "odds": 0.0,
     "ev": 0.0,
     "exhibit": null,
@@ -1250,9 +1324,83 @@
    },
    {
     "waku": 6,
-    "name": "新田芳美",
+    "name": "後藤翔之",
+    "cls": "A2",
+    "prob": 0.2307,
+    "odds": 4.5,
+    "ev": 1.038,
+    "exhibit": null,
+    "tag": ""
+   }
+  ]
+ },
+ "06-01": {
+  "jcd": "06",
+  "place": "浜名湖",
+  "rno": 1,
+  "t3": [],
+  "sets": [],
+  "deadline": "10:28",
+  "race_type": "予選",
+  "wind_m": 3,
+  "wave_cm": 1,
+  "fetched": "10:05",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "本田愛",
     "cls": "B1",
-    "prob": 0.0374,
+    "prob": 0.4764,
+    "odds": 1.0,
+    "ev": 0.476,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 2,
+    "name": "乃村康友",
+    "cls": "B1",
+    "prob": 0.0799,
+    "odds": 7.5,
+    "ev": 0.599,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 3,
+    "name": "松本怜",
+    "cls": "B1",
+    "prob": 0.0701,
+    "odds": 3.7,
+    "ev": 0.259,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 4,
+    "name": "藤田竜弘",
+    "cls": "A2",
+    "prob": 0.2656,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 5,
+    "name": "島崎丈一",
+    "cls": "B1",
+    "prob": 0.0745,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 6,
+    "name": "崎利仁",
+    "cls": "B1",
+    "prob": 0.0335,
     "odds": 0.0,
     "ev": 0.0,
     "exhibit": null,
