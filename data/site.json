@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "11/30 09:35",
+ "updated": "11/30 09:40",
  "races": [
   {
    "jcd": "14",
@@ -897,43 +897,117 @@
    "race_type": "とにかくなる",
    "wind_m": 1,
    "wave_cm": 1,
-   "fetched": "09:35",
+   "fetched": "09:40",
    "boats": [
     {
      "waku": 1,
      "name": "中田竜太",
      "cls": "A1",
-     "prob": 0.7914,
+     "prob": 0.741,
      "odds": 1.7,
-     "ev": 1.345,
-     "exhibit": null,
+     "ev": 1.26,
+     "exhibit": 6.67,
      "tag": ""
     },
     {
      "waku": 2,
      "name": "妻鳥晋也",
      "cls": "B1",
-     "prob": 0.0409,
+     "prob": 0.101,
      "odds": 10.5,
-     "ev": 0.43,
-     "exhibit": null,
+     "ev": 1.061,
+     "exhibit": 6.69,
      "tag": ""
     },
     {
      "waku": 3,
      "name": "樋江井舞",
      "cls": "B1",
-     "prob": 0.0246,
+     "prob": 0.0403,
      "odds": 1.5,
-     "ev": 0.037,
-     "exhibit": null,
+     "ev": 0.06,
+     "exhibit": 6.69,
      "tag": ""
     },
     {
      "waku": 4,
      "name": "服部達哉",
      "cls": "A2",
-     "prob": 0.0648,
+     "prob": 0.0564,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": 6.74,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "船岡洋一",
+     "cls": "A1",
+     "prob": 0.0567,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": 6.8,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "久保翔耶",
+     "cls": "B2",
+     "prob": 0.0046,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": 6.76,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "23",
+   "place": "唐津",
+   "rno": 4,
+   "t3": [],
+   "sets": [],
+   "deadline": "10:05",
+   "race_type": "おは4戦",
+   "wind_m": 3,
+   "wave_cm": 3,
+   "fetched": "09:40",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "石塚裕介",
+     "cls": "B1",
+     "prob": 0.4936,
+     "odds": 1.0,
+     "ev": 0.494,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "守屋大地",
+     "cls": "B1",
+     "prob": 0.1231,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "羽野諒",
+     "cls": "B1",
+     "prob": 0.0708,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "村松修二",
+     "cls": "A2",
+     "prob": 0.1351,
      "odds": 0.0,
      "ev": 0.0,
      "exhibit": null,
@@ -941,9 +1015,9 @@
     },
     {
      "waku": 5,
-     "name": "船岡洋一",
-     "cls": "A1",
-     "prob": 0.0641,
+     "name": "三苫晃幸",
+     "cls": "A2",
+     "prob": 0.1282,
      "odds": 0.0,
      "ev": 0.0,
      "exhibit": null,
@@ -951,9 +1025,9 @@
     },
     {
      "waku": 6,
-     "name": "久保翔耶",
-     "cls": "B2",
-     "prob": 0.0142,
+     "name": "徳増秀樹",
+     "cls": "A1",
+     "prob": 0.0492,
      "odds": 0.0,
      "ev": 0.0,
      "exhibit": null,
