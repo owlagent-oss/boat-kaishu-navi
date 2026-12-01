@@ -11141,7 +11141,7 @@
   "race_type": "一般戦",
   "wind_m": 2,
   "wave_cm": 1,
-  "fetched": "17:45",
+  "fetched": "17:50",
   "boats": [
    {
     "waku": 1,
@@ -11168,8 +11168,8 @@
     "name": "大野芳顕",
     "cls": "A2",
     "prob": 0.1301,
-    "odds": 0.0,
-    "ev": 0.0,
+    "odds": 41.0,
+    "ev": 5.335,
     "exhibit": 6.75,
     "tag": ""
    },
@@ -11178,8 +11178,8 @@
     "name": "港理樹",
     "cls": "B1",
     "prob": 0.0394,
-    "odds": 4.0,
-    "ev": 0.157,
+    "odds": 20.5,
+    "ev": 0.807,
     "exhibit": 6.76,
     "tag": ""
    },
@@ -11198,8 +11198,8 @@
     "name": "永井源",
     "cls": "A2",
     "prob": 0.07,
-    "odds": 0.0,
-    "ev": 0.0,
+    "odds": 30.7,
+    "ev": 2.149,
     "exhibit": 6.76,
     "tag": ""
    }
@@ -11215,66 +11215,66 @@
   "race_type": "ドラドキ3",
   "wind_m": 6,
   "wave_cm": 5,
-  "fetched": "17:45",
+  "fetched": "17:50",
   "boats": [
    {
     "waku": 1,
     "name": "中村泰平",
     "cls": "A1",
-    "prob": 0.7844,
+    "prob": 0.7247,
     "odds": 1.0,
-    "ev": 0.784,
-    "exhibit": null,
+    "ev": 0.725,
+    "exhibit": 6.95,
     "tag": ""
    },
    {
     "waku": 2,
     "name": "佐竹太一",
     "cls": "B1",
-    "prob": 0.0505,
-    "odds": 113.2,
-    "ev": 5.72,
-    "exhibit": null,
+    "prob": 0.1068,
+    "odds": 114.0,
+    "ev": 12.178,
+    "exhibit": 6.86,
     "tag": ""
    },
    {
     "waku": 3,
     "name": "伊藤喜智",
     "cls": "A2",
-    "prob": 0.0422,
+    "prob": 0.0771,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.98,
     "tag": ""
    },
    {
     "waku": 4,
     "name": "倉田郁美",
     "cls": "B1",
-    "prob": 0.0333,
-    "odds": 113.2,
-    "ev": 3.768,
-    "exhibit": null,
+    "prob": 0.0208,
+    "odds": 57.0,
+    "ev": 1.185,
+    "exhibit": 7.03,
     "tag": ""
    },
    {
     "waku": 5,
     "name": "橋本明",
     "cls": "B1",
-    "prob": 0.0696,
+    "prob": 0.0643,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.82,
     "tag": ""
    },
    {
     "waku": 6,
     "name": "倉持幸太",
     "cls": "B2",
-    "prob": 0.02,
+    "prob": 0.0063,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.9,
     "tag": ""
    }
   ]
@@ -11289,7 +11289,7 @@
   "race_type": "予選",
   "wind_m": 2,
   "wave_cm": 2,
-  "fetched": "17:45",
+  "fetched": "17:50",
   "boats": [
    {
     "waku": 1,
@@ -11350,6 +11350,157 @@
     "ev": 0.134,
     "exhibit": null,
     "tag": ""
+   }
+  ]
+ },
+ "12-07": {
+  "jcd": "12",
+  "place": "住之江",
+  "rno": 7,
+  "t3": [
+   {
+    "first": 4,
+    "combos": [
+     {
+      "c": "4-1-6",
+      "p": 0.0221,
+      "odds": 67.5
+     },
+     {
+      "c": "4-1-5",
+      "p": 0.0194,
+      "odds": 62.0
+     },
+     {
+      "c": "4-1-2",
+      "p": 0.017,
+      "odds": 28.3
+     },
+     {
+      "c": "4-1-3",
+      "p": 0.0142,
+      "odds": 73.3
+     },
+     {
+      "c": "4-5-1",
+      "p": 0.0127,
+      "odds": 125.9
+     },
+     {
+      "c": "4-2-1",
+      "p": 0.0116,
+      "odds": 31.4
+     },
+     {
+      "c": "4-5-6",
+      "p": 0.0087,
+      "odds": 216.2
+     },
+     {
+      "c": "4-6-1",
+      "p": 0.0083,
+      "odds": 164.2
+     }
+    ],
+    "box": [
+     4,
+     1,
+     5
+    ],
+    "box_odds": {
+     "4-1-5": 62.0,
+     "4-5-1": 125.9,
+     "1-4-5": 43.9,
+     "1-5-4": 76.7,
+     "5-4-1": 150.8,
+     "5-1-4": 136.5
+    }
+   }
+  ],
+  "sets": [],
+  "deadline": "18:15",
+  "race_type": "予選",
+  "wind_m": 0,
+  "wave_cm": 1,
+  "fetched": "17:50",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "吉川晴人",
+    "cls": "A2",
+    "prob": 0.6044,
+    "odds": 1.1,
+    "ev": 0.665,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.4255,
+    "mev": 0.485,
+    "mkt": false
+   },
+   {
+    "waku": 2,
+    "name": "山田雄太",
+    "cls": "A2",
+    "prob": 0.0731,
+    "odds": 12.7,
+    "ev": 0.929,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.1885,
+    "mev": 2.483,
+    "mkt": true
+   },
+   {
+    "waku": 3,
+    "name": "佐藤太亮",
+    "cls": "B1",
+    "prob": 0.0517,
+    "odds": 6.3,
+    "ev": 0.326,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.111,
+    "mev": 0.725,
+    "mkt": false
+   },
+   {
+    "waku": 4,
+    "name": "山本隆幸",
+    "cls": "A1",
+    "prob": 0.1699,
+    "odds": 12.7,
+    "ev": 2.158,
+    "exhibit": null,
+    "tag": "sub",
+    "mp": 0.1684,
+    "mev": 2.219,
+    "mkt": true
+   },
+   {
+    "waku": 5,
+    "name": "抹香雄三",
+    "cls": "B1",
+    "prob": 0.0617,
+    "odds": 12.7,
+    "ev": 0.783,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0633,
+    "mev": 0.834,
+    "mkt": false
+   },
+   {
+    "waku": 6,
+    "name": "深澤達徳",
+    "cls": "B1",
+    "prob": 0.0391,
+    "odds": 12.7,
+    "ev": 0.497,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0432,
+    "mev": 0.57,
+    "mkt": false
    }
   ]
  }
