@@ -9569,66 +9569,66 @@
   "race_type": "一般戦",
   "wind_m": 2,
   "wave_cm": 1,
-  "fetched": "16:50",
+  "fetched": "16:55",
   "boats": [
    {
     "waku": 1,
     "name": "西村美智",
     "cls": "A2",
-    "prob": 0.5939,
+    "prob": 0.7269,
     "odds": 1.0,
-    "ev": 0.594,
-    "exhibit": null,
+    "ev": 0.727,
+    "exhibit": 6.73,
     "tag": ""
    },
    {
     "waku": 2,
     "name": "加藤綾",
     "cls": "B1",
-    "prob": 0.0558,
+    "prob": 0.108,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.8,
     "tag": ""
    },
    {
     "waku": 3,
     "name": "笠野友紀",
     "cls": "B1",
-    "prob": 0.0525,
+    "prob": 0.037,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.83,
     "tag": ""
    },
    {
     "waku": 4,
     "name": "星田夢結",
     "cls": "B2",
-    "prob": 0.0294,
+    "prob": 0.0225,
     "odds": 12.7,
-    "ev": 0.373,
-    "exhibit": null,
+    "ev": 0.286,
+    "exhibit": 6.76,
     "tag": ""
    },
    {
     "waku": 5,
     "name": "大瀧明日",
     "cls": "A2",
-    "prob": 0.2148,
+    "prob": 0.0862,
     "odds": 12.7,
-    "ev": 2.728,
-    "exhibit": null,
+    "ev": 1.095,
+    "exhibit": 6.8,
     "tag": ""
    },
    {
     "waku": 6,
     "name": "白石有美",
     "cls": "B2",
-    "prob": 0.0536,
+    "prob": 0.0193,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.81,
     "tag": ""
    }
   ]
@@ -9760,7 +9760,7 @@
   "race_type": "一般",
   "wind_m": 6,
   "wave_cm": 5,
-  "fetched": "16:50",
+  "fetched": "16:55",
   "boats": [
    {
     "waku": 1,
@@ -9835,6 +9835,98 @@
     "tag": "",
     "mp": 0.1688,
     "mev": 0.473,
+    "mkt": false
+   }
+  ]
+ },
+ "12-05": {
+  "jcd": "12",
+  "place": "住之江",
+  "rno": 5,
+  "t3": [],
+  "sets": [],
+  "deadline": "17:19",
+  "race_type": "住之江ファイ",
+  "wind_m": 0,
+  "wave_cm": 1,
+  "fetched": "16:55",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "和田兼輔",
+    "cls": "A1",
+    "prob": 0.7827,
+    "odds": 1.1,
+    "ev": 0.861,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.6194,
+    "mev": 0.693,
+    "mkt": false
+   },
+   {
+    "waku": 2,
+    "name": "宮内直哉",
+    "cls": "B1",
+    "prob": 0.0324,
+    "odds": 15.7,
+    "ev": 0.509,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0645,
+    "mev": 1.031,
+    "mkt": false
+   },
+   {
+    "waku": 3,
+    "name": "村上彰一",
+    "cls": "B1",
+    "prob": 0.0237,
+    "odds": 7.8,
+    "ev": 0.185,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0879,
+    "mev": 0.698,
+    "mkt": false
+   },
+   {
+    "waku": 4,
+    "name": "岡部哲",
+    "cls": "B1",
+    "prob": 0.0498,
+    "odds": 15.7,
+    "ev": 0.781,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0785,
+    "mev": 1.254,
+    "mkt": true
+   },
+   {
+    "waku": 5,
+    "name": "中野仁照",
+    "cls": "B2",
+    "prob": 0.0726,
+    "odds": 7.8,
+    "ev": 0.566,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.1014,
+    "mev": 0.805,
+    "mkt": false
+   },
+   {
+    "waku": 6,
+    "name": "前出達吉",
+    "cls": "A2",
+    "prob": 0.0388,
+    "odds": 15.7,
+    "ev": 0.609,
+    "exhibit": null,
+    "tag": "",
+    "mp": 0.0483,
+    "mev": 0.772,
     "mkt": false
    }
   ]
