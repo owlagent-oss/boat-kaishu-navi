@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "12/02 08:10",
+ "updated": "12/02 08:15",
  "races": [
   {
    "jcd": "14",
@@ -12,7 +12,7 @@
    "race_type": "とるならなる",
    "wind_m": 2,
    "wave_cm": 2,
-   "fetched": "08:10",
+   "fetched": "08:15",
    "boats": [
     {
      "waku": 1,
