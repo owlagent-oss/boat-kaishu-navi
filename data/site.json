@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "12/01 14:25",
+ "updated": "12/01 14:30",
  "races": [
   {
    "jcd": "21",
@@ -4216,15 +4216,15 @@
    "race_type": "ブレイクタイ",
    "wind_m": 3,
    "wave_cm": 1,
-   "fetched": "14:25",
+   "fetched": "14:30",
    "boats": [
     {
      "waku": 1,
      "name": "藤田竜弘",
      "cls": "A2",
      "prob": 0.6069,
-     "odds": 1.1,
-     "ev": 0.668,
+     "odds": 1.5,
+     "ev": 0.91,
      "exhibit": 6.81,
      "tag": ""
     },
@@ -4233,8 +4233,8 @@
      "name": "河合三弘",
      "cls": "B1",
      "prob": 0.0762,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 13.5,
+     "ev": 1.029,
      "exhibit": 6.8,
      "tag": ""
     },
@@ -4253,8 +4253,8 @@
      "name": "櫻本あゆ",
      "cls": "A1",
      "prob": 0.198,
-     "odds": 2.1,
-     "ev": 0.416,
+     "odds": 2.7,
+     "ev": 0.535,
      "exhibit": 6.68,
      "tag": ""
     },
@@ -4263,8 +4263,8 @@
      "name": "畔柳俊吾",
      "cls": "B1",
      "prob": 0.0802,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 4.5,
+     "ev": 0.361,
      "exhibit": 6.68,
      "tag": ""
     },
@@ -4290,7 +4290,7 @@
    "race_type": "予選特賞",
    "wind_m": 1,
    "wave_cm": 2,
-   "fetched": "14:25",
+   "fetched": "14:30",
    "boats": [
     {
      "waku": 1,
@@ -4350,6 +4350,80 @@
      "odds": 22.5,
      "ev": 1.205,
      "exhibit": 6.74,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "13",
+   "place": "尼崎",
+   "rno": 10,
+   "t3": [],
+   "sets": [],
+   "deadline": "14:54",
+   "race_type": "準優勝戦",
+   "wind_m": 5,
+   "wave_cm": 3,
+   "fetched": "14:30",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "山川雄大",
+     "cls": "B1",
+     "prob": 0.3681,
+     "odds": 1.8,
+     "ev": 0.663,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "末永由楽",
+     "cls": "A2",
+     "prob": 0.0878,
+     "odds": 4.5,
+     "ev": 0.395,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "古結宏",
+     "cls": "A1",
+     "prob": 0.3054,
+     "odds": 2.2,
+     "ev": 0.672,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "山下昂大",
+     "cls": "A2",
+     "prob": 0.1453,
+     "odds": 9.0,
+     "ev": 1.308,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "天野晶夫",
+     "cls": "A2",
+     "prob": 0.0599,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "川口貴久",
+     "cls": "B1",
+     "prob": 0.0335,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
      "tag": ""
     }
    ]
