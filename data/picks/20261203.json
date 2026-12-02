@@ -1,1 +1,76 @@
-{}
+{
+ "23-01": {
+  "jcd": "23",
+  "place": "唐津",
+  "rno": 1,
+  "t3": [],
+  "sets": [],
+  "deadline": "08:35",
+  "race_type": "朝1戦",
+  "wind_m": 4,
+  "wave_cm": 4,
+  "fetched": "08:10",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "上原崚",
+    "cls": "A2",
+    "prob": 0.785,
+    "odds": 1.0,
+    "ev": 0.785,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 2,
+    "name": "加藤雅之",
+    "cls": "B2",
+    "prob": 0.0347,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 3,
+    "name": "小畑実成",
+    "cls": "B1",
+    "prob": 0.0344,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 4,
+    "name": "赤池修平",
+    "cls": "B1",
+    "prob": 0.0561,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 5,
+    "name": "須藤隆雄",
+    "cls": "B1",
+    "prob": 0.0439,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 6,
+    "name": "大橋栄里",
+    "cls": "B1",
+    "prob": 0.046,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   }
+  ]
+ }
+}
