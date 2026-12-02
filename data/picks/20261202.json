@@ -344,66 +344,66 @@
   "race_type": "サンライズW",
   "wind_m": 0,
   "wave_cm": 1,
-  "fetched": "08:55",
+  "fetched": "09:00",
   "boats": [
    {
     "waku": 1,
     "name": "津久井拓",
     "cls": "A2",
-    "prob": 0.5795,
+    "prob": 0.6407,
     "odds": 1.5,
-    "ev": 0.869,
-    "exhibit": null,
+    "ev": 0.961,
+    "exhibit": 6.76,
     "tag": ""
    },
    {
     "waku": 2,
     "name": "上瀧絢也",
     "cls": "B1",
-    "prob": 0.0585,
+    "prob": 0.0943,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.71,
     "tag": ""
    },
    {
     "waku": 3,
     "name": "増本杏珠",
     "cls": "B2",
-    "prob": 0.0346,
+    "prob": 0.0428,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.71,
     "tag": ""
    },
    {
     "waku": 4,
     "name": "坂元浩仁",
     "cls": "A1",
-    "prob": 0.196,
+    "prob": 0.1406,
     "odds": 1.5,
-    "ev": 0.294,
-    "exhibit": null,
+    "ev": 0.211,
+    "exhibit": 6.8,
     "tag": ""
    },
    {
     "waku": 5,
     "name": "間庭菜摘",
     "cls": "B1",
-    "prob": 0.0868,
+    "prob": 0.0706,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.74,
     "tag": ""
    },
    {
     "waku": 6,
     "name": "佐口達也",
     "cls": "B1",
-    "prob": 0.0445,
+    "prob": 0.011,
     "odds": 0.0,
     "ev": 0.0,
-    "exhibit": null,
+    "exhibit": 6.81,
     "tag": ""
    }
   ]
