@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "12/03 08:40",
+ "updated": "12/03 08:45",
  "races": [
   {
    "jcd": "21",
@@ -104,7 +104,7 @@
    "race_type": "モー2ング戦",
    "wind_m": 4,
    "wave_cm": 4,
-   "fetched": "08:40",
+   "fetched": "08:45",
    "boats": [
     {
      "waku": 1,
