@@ -400,7 +400,7 @@
   "race_type": "3ライズ戦",
   "wind_m": 3,
   "wave_cm": 3,
-  "fetched": "09:15",
+  "fetched": "09:20",
   "boats": [
    {
     "waku": 1,
@@ -427,8 +427,8 @@
     "name": "金子賢志",
     "cls": "A1",
     "prob": 0.2729,
-    "odds": 37.5,
-    "ev": 10.236,
+    "odds": 13.0,
+    "ev": 3.548,
     "exhibit": 6.61,
     "tag": ""
    },
@@ -447,8 +447,8 @@
     "name": "古園井綾",
     "cls": "B2",
     "prob": 0.0031,
-    "odds": 37.5,
-    "ev": 0.117,
+    "odds": 39.0,
+    "ev": 0.121,
     "exhibit": 6.7,
     "tag": ""
    },
@@ -457,8 +457,8 @@
     "name": "加藤高史",
     "cls": "B1",
     "prob": 0.0166,
-    "odds": 37.5,
-    "ev": 0.624,
+    "odds": 39.0,
+    "ev": 0.649,
     "exhibit": 6.73,
     "tag": ""
    }
@@ -474,7 +474,7 @@
   "race_type": "サンライズX",
   "wind_m": 0,
   "wave_cm": 1,
-  "fetched": "09:15",
+  "fetched": "09:20",
   "boats": [
    {
     "waku": 1,
