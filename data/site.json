@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "12/03 09:55",
+ "updated": "12/03 10:00",
  "races": [
   {
    "jcd": "21",
@@ -899,7 +899,7 @@
    "race_type": "ファーストB",
    "wind_m": 0,
    "wave_cm": 1,
-   "fetched": "09:55",
+   "fetched": "10:00",
    "boats": [
     {
      "waku": 1,
@@ -916,8 +916,8 @@
      "name": "佐々木英",
      "cls": "B1",
      "prob": 0.0694,
-     "odds": 12.7,
-     "ev": 0.882,
+     "odds": 13.8,
+     "ev": 0.958,
      "exhibit": null,
      "tag": ""
     },
@@ -936,8 +936,8 @@
      "name": "佐藤世那",
      "cls": "B1",
      "prob": 0.0597,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 13.8,
+     "ev": 0.824,
      "exhibit": null,
      "tag": ""
     },
@@ -956,8 +956,82 @@
      "name": "和田操拓",
      "cls": "B1",
      "prob": 0.0429,
-     "odds": 25.5,
-     "ev": 1.094,
+     "odds": 27.7,
+     "ev": 1.189,
+     "exhibit": null,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "23",
+   "place": "唐津",
+   "rno": 5,
+   "t3": [],
+   "sets": [],
+   "deadline": "10:22",
+   "race_type": "レッツ5特賞",
+   "wind_m": 3,
+   "wave_cm": 3,
+   "fetched": "10:00",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "北川太一",
+     "cls": "A2",
+     "prob": 0.5334,
+     "odds": 1.0,
+     "ev": 0.533,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "大平誉史",
+     "cls": "A1",
+     "prob": 0.134,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "三宅健太",
+     "cls": "B1",
+     "prob": 0.0985,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "加藤雅之",
+     "cls": "B2",
+     "prob": 0.059,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "小林愛実",
+     "cls": "B1",
+     "prob": 0.122,
+     "odds": 4.1,
+     "ev": 0.5,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "佃來紀",
+     "cls": "A2",
+     "prob": 0.0532,
+     "odds": 0.0,
+     "ev": 0.0,
      "exhibit": null,
      "tag": ""
     }
