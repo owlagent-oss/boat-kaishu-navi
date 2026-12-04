@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "12/04 21:25",
+ "updated": "12/04 21:30",
  "races": [
   {
    "jcd": "23",
@@ -20854,6 +20854,98 @@
      "tag": "",
      "mp": 0.0082,
      "mev": 0.462,
+     "mkt": false
+    }
+   ]
+  },
+  {
+   "jcd": "19",
+   "place": "下関",
+   "rno": 10,
+   "t3": [],
+   "sets": [],
+   "deadline": "21:51",
+   "race_type": "準優勝戦",
+   "wind_m": 0,
+   "wave_cm": 1,
+   "fetched": "21:30",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "佐藤大佑",
+     "cls": "A1",
+     "prob": 0.6231,
+     "odds": 1.7,
+     "ev": 1.059,
+     "exhibit": null,
+     "tag": "sub",
+     "mp": 0.6072,
+     "mev": 1.044,
+     "mkt": false
+    },
+    {
+     "waku": 2,
+     "name": "若林将",
+     "cls": "A1",
+     "prob": 0.1048,
+     "odds": 4.0,
+     "ev": 0.419,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.1856,
+     "mev": 0.751,
+     "mkt": false
+    },
+    {
+     "waku": 3,
+     "name": "海老澤泰",
+     "cls": "B1",
+     "prob": 0.0478,
+     "odds": 12.0,
+     "ev": 0.574,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0616,
+     "mev": 0.748,
+     "mkt": false
+    },
+    {
+     "waku": 4,
+     "name": "松田憲幸",
+     "cls": "B2",
+     "prob": 0.0621,
+     "odds": 16.0,
+     "ev": 0.994,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0385,
+     "mev": 0.624,
+     "mkt": false
+    },
+    {
+     "waku": 5,
+     "name": "北中元樹",
+     "cls": "A1",
+     "prob": 0.1121,
+     "odds": 3.2,
+     "ev": 0.359,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0739,
+     "mev": 0.239,
+     "mkt": false
+    },
+    {
+     "waku": 6,
+     "name": "高倉孝太",
+     "cls": "A2",
+     "prob": 0.0501,
+     "odds": 19.2,
+     "ev": 0.962,
+     "exhibit": null,
+     "tag": "",
+     "mp": 0.0331,
+     "mev": 0.643,
      "mkt": false
     }
    ]
