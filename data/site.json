@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "12/04 09:20",
+ "updated": "12/04 09:25",
  "races": [
   {
    "jcd": "23",
@@ -911,155 +911,214 @@
    "place": "芦屋",
    "rno": 3,
    "t3": [],
-   "sets": [],
+   "sets": [
+    {
+     "first": 3,
+     "dev": 88.0,
+     "tan": 8.6,
+     "combos": [
+      {
+       "c": "3-1-2",
+       "odds": 12.6
+      },
+      {
+       "c": "3-1-4",
+       "odds": 14.5
+      },
+      {
+       "c": "3-1-5",
+       "odds": 15.6
+      },
+      {
+       "c": "3-2-1",
+       "odds": 31.7
+      }
+     ]
+    },
+    {
+     "first": 3,
+     "dev": 88.0,
+     "tan": 8.6,
+     "combos": [
+      {
+       "c": "3-1-2",
+       "odds": 12.6
+      },
+      {
+       "c": "3-1-4",
+       "odds": 14.5
+      },
+      {
+       "c": "3-1-5",
+       "odds": 15.6
+      },
+      {
+       "c": "3-2-1",
+       "odds": 31.7
+      }
+     ]
+    }
+   ],
    "deadline": "09:39",
    "race_type": "サンライズX",
    "wind_m": 1,
    "wave_cm": 1,
-   "fetched": "09:20",
+   "fetched": "09:25",
    "boats": [
     {
      "waku": 1,
      "name": "山本梨菜",
      "cls": "A2",
-     "prob": 0.2992,
-     "odds": 1.0,
-     "ev": 0.299,
-     "exhibit": null,
+     "prob": 0.3022,
+     "odds": 1.1,
+     "ev": 0.332,
+     "exhibit": 6.7,
      "tag": "",
-     "mp": 0.4463,
-     "mev": 0.818,
+     "mp": 0.4488,
+     "mev": 1.018,
      "mkt": false
     },
     {
      "waku": 1,
      "name": "國崎良春",
      "cls": "A2",
-     "prob": 0.3248,
-     "odds": 1.0,
-     "ev": 0.325,
-     "exhibit": null,
+     "prob": 0.2725,
+     "odds": 1.1,
+     "ev": 0.3,
+     "exhibit": 6.7,
      "tag": "",
-     "mp": 0.4463,
-     "mev": 0.818,
+     "mp": 0.4488,
+     "mev": 1.018,
      "mkt": false
     },
     {
      "waku": 2,
      "name": "高橋勲",
      "cls": "B1",
-     "prob": 0.0368,
-     "odds": 0.0,
-     "ev": 0.0,
-     "exhibit": null,
-     "tag": ""
+     "prob": 0.0335,
+     "odds": 17.2,
+     "ev": 0.576,
+     "exhibit": 6.71,
+     "tag": "",
+     "mp": 0.0823,
+     "mev": 2.918,
+     "mkt": true
     },
     {
      "waku": 2,
      "name": "倉田茂将",
      "cls": "B1",
-     "prob": 0.0329,
-     "odds": 0.0,
-     "ev": 0.0,
-     "exhibit": null,
-     "tag": ""
+     "prob": 0.0384,
+     "odds": 17.2,
+     "ev": 0.661,
+     "exhibit": 6.71,
+     "tag": "",
+     "mp": 0.0823,
+     "mev": 2.918,
+     "mkt": true
     },
     {
      "waku": 3,
      "name": "西野翔太",
      "cls": "A1",
-     "prob": 0.0294,
-     "odds": 13.5,
-     "ev": 0.397,
-     "exhibit": null,
+     "prob": 0.1026,
+     "odds": 8.6,
+     "ev": 0.882,
+     "exhibit": 6.7,
      "tag": "",
-     "mp": 0.3077,
-     "mev": 7.616,
+     "mp": 0.333,
+     "mev": 5.904,
      "mkt": true
     },
     {
      "waku": 3,
      "name": "鈴木孝明",
      "cls": "A1",
-     "prob": 0.0324,
-     "odds": 13.5,
-     "ev": 0.437,
-     "exhibit": null,
+     "prob": 0.1016,
+     "odds": 8.6,
+     "ev": 0.874,
+     "exhibit": 6.7,
      "tag": "",
-     "mp": 0.3077,
-     "mev": 7.616,
+     "mp": 0.333,
+     "mev": 5.904,
      "mkt": true
     },
     {
      "waku": 4,
      "name": "石川哲秀",
      "cls": "B1",
-     "prob": 0.0378,
-     "odds": 13.5,
-     "ev": 0.51,
-     "exhibit": null,
+     "prob": 0.0219,
+     "odds": 8.6,
+     "ev": 0.188,
+     "exhibit": 6.75,
      "tag": "",
-     "mp": 0.0722,
-     "mev": 1.787,
-     "mkt": true
+     "mp": 0.0644,
+     "mev": 1.141,
+     "mkt": false
     },
     {
      "waku": 4,
      "name": "白井友晴",
      "cls": "B1",
-     "prob": 0.049,
-     "odds": 13.5,
-     "ev": 0.662,
-     "exhibit": null,
+     "prob": 0.0255,
+     "odds": 8.6,
+     "ev": 0.219,
+     "exhibit": 6.75,
      "tag": "",
-     "mp": 0.0722,
-     "mev": 1.787,
-     "mkt": true
+     "mp": 0.0644,
+     "mev": 1.141,
+     "mkt": false
     },
     {
      "waku": 5,
      "name": "今泉博人",
      "cls": "B2",
-     "prob": 0.0142,
-     "odds": 0.0,
-     "ev": 0.0,
-     "exhibit": null,
-     "tag": ""
+     "prob": 0.0081,
+     "odds": 17.2,
+     "ev": 0.139,
+     "exhibit": 6.72,
+     "tag": "",
+     "mp": 0.0489,
+     "mev": 1.732,
+     "mkt": true
     },
     {
      "waku": 5,
      "name": "金田智博",
      "cls": "A2",
-     "prob": 0.0504,
-     "odds": 0.0,
-     "ev": 0.0,
-     "exhibit": null,
-     "tag": ""
+     "prob": 0.0431,
+     "odds": 17.2,
+     "ev": 0.742,
+     "exhibit": 6.72,
+     "tag": "",
+     "mp": 0.0489,
+     "mev": 1.732,
+     "mkt": true
     },
     {
      "waku": 6,
      "name": "石井裕美",
      "cls": "B1",
-     "prob": 0.0242,
-     "odds": 13.5,
-     "ev": 0.326,
-     "exhibit": null,
+     "prob": 0.011,
+     "odds": 8.6,
+     "ev": 0.095,
+     "exhibit": 6.74,
      "tag": "",
-     "mp": 0.0295,
-     "mev": 0.731,
+     "mp": 0.0226,
+     "mev": 0.401,
      "mkt": false
     },
     {
      "waku": 6,
      "name": "宮田龍馬",
      "cls": "A1",
-     "prob": 0.069,
-     "odds": 13.5,
-     "ev": 0.932,
-     "exhibit": null,
+     "prob": 0.0396,
+     "odds": 8.6,
+     "ev": 0.341,
+     "exhibit": 6.74,
      "tag": "",
-     "mp": 0.0295,
-     "mev": 0.731,
+     "mp": 0.0226,
+     "mev": 0.401,
      "mkt": false
     }
    ]
