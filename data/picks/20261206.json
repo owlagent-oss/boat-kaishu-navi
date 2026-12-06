@@ -11367,5 +11367,79 @@
     "tag": ""
    }
   ]
+ },
+ "24-08": {
+  "jcd": "24",
+  "place": "大村",
+  "rno": 8,
+  "t3": [],
+  "sets": [],
+  "deadline": "18:33",
+  "race_type": "一般",
+  "wind_m": 6,
+  "wave_cm": 5,
+  "fetched": "18:16",
+  "boats": [
+   {
+    "waku": 1,
+    "name": "浦野海",
+    "cls": "B2",
+    "prob": 0.4348,
+    "odds": 1.0,
+    "ev": 0.435,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 2,
+    "name": "中野孝二",
+    "cls": "B1",
+    "prob": 0.0894,
+    "odds": 6.5,
+    "ev": 0.581,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 3,
+    "name": "有賀達也",
+    "cls": "A2",
+    "prob": 0.1585,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 4,
+    "name": "中村有裕",
+    "cls": "A2",
+    "prob": 0.1949,
+    "odds": 4.8,
+    "ev": 0.935,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 5,
+    "name": "福嶋智之",
+    "cls": "B1",
+    "prob": 0.075,
+    "odds": 0.0,
+    "ev": 0.0,
+    "exhibit": null,
+    "tag": ""
+   },
+   {
+    "waku": 6,
+    "name": "山下智己",
+    "cls": "B2",
+    "prob": 0.0476,
+    "odds": 19.5,
+    "ev": 0.928,
+    "exhibit": null,
+    "tag": ""
+   }
+  ]
  }
 }
