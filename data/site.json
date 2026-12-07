@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "12/07 19:10",
+ "updated": "12/07 19:15",
  "races": [
   {
    "jcd": "17",
@@ -11543,15 +11543,15 @@
    "race_type": "蒼月まるる特",
    "wind_m": 1,
    "wave_cm": 1,
-   "fetched": "19:10",
+   "fetched": "19:15",
    "boats": [
     {
      "waku": 1,
      "name": "峰重力也",
      "cls": "A2",
      "prob": 0.5261,
-     "odds": 1.2,
-     "ev": 0.631,
+     "odds": 1.0,
+     "ev": 0.526,
      "exhibit": 6.78,
      "tag": ""
     },
@@ -11560,8 +11560,8 @@
      "name": "高倉和士",
      "cls": "A1",
      "prob": 0.3115,
-     "odds": 2.7,
-     "ev": 0.841,
+     "odds": 9.5,
+     "ev": 2.959,
      "exhibit": 6.82,
      "tag": ""
     },
@@ -11580,8 +11580,8 @@
      "name": "井川大作",
      "cls": "B1",
      "prob": 0.0337,
-     "odds": 6.7,
-     "ev": 0.226,
+     "odds": 33.3,
+     "ev": 1.122,
      "exhibit": 6.85,
      "tag": ""
     },
@@ -11600,9 +11600,83 @@
      "name": "鈴木雅希",
      "cls": "A2",
      "prob": 0.0275,
+     "odds": 66.7,
+     "ev": 1.836,
+     "exhibit": 6.83,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "24",
+   "place": "大村",
+   "rno": 10,
+   "t3": [],
+   "sets": [],
+   "deadline": "19:36",
+   "race_type": "特別選抜戦",
+   "wind_m": 3,
+   "wave_cm": 2,
+   "fetched": "19:15",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "馬袋義則",
+     "cls": "A1",
+     "prob": 0.8115,
+     "odds": 1.0,
+     "ev": 0.811,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "松尾光広",
+     "cls": "B1",
+     "prob": 0.0346,
      "odds": 0.0,
      "ev": 0.0,
-     "exhibit": 6.83,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "宮本夏樹",
+     "cls": "B2",
+     "prob": 0.0361,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "笠置博之",
+     "cls": "A1",
+     "prob": 0.0554,
+     "odds": 5.2,
+     "ev": 0.288,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "森雄利",
+     "cls": "B1",
+     "prob": 0.0346,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "深水慎一",
+     "cls": "A2",
+     "prob": 0.0279,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
      "tag": ""
     }
    ]
