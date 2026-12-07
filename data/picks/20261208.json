@@ -9,7 +9,7 @@
   "race_type": "一般",
   "wind_m": 3,
   "wave_cm": 3,
-  "fetched": "08:15",
+  "fetched": "08:20",
   "boats": [
    {
     "waku": 1,
@@ -26,8 +26,8 @@
     "name": "小宮涼雅",
     "cls": "B1",
     "prob": 0.0623,
-    "odds": 0.0,
-    "ev": 0.0,
+    "odds": 9.7,
+    "ev": 0.604,
     "exhibit": null,
     "tag": ""
    },
@@ -36,8 +36,8 @@
     "name": "屋良龍紀",
     "cls": "B1",
     "prob": 0.044,
-    "odds": 0.0,
-    "ev": 0.0,
+    "odds": 19.5,
+    "ev": 0.857,
     "exhibit": null,
     "tag": ""
    },
