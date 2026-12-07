@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "12/07 18:10",
+ "updated": "12/07 18:15",
  "races": [
   {
    "jcd": "17",
@@ -11139,7 +11139,7 @@
    "race_type": "一般",
    "wind_m": 3,
    "wave_cm": 2,
-   "fetched": "18:10",
+   "fetched": "18:15",
    "boats": [
     {
      "waku": 1,
@@ -11156,8 +11156,8 @@
      "name": "金子龍斗",
      "cls": "B1",
      "prob": 0.0583,
-     "odds": 6.7,
-     "ev": 0.39,
+     "odds": 7.5,
+     "ev": 0.437,
      "exhibit": null,
      "tag": ""
     },
