@@ -2,9 +2,11 @@ name: update
 # GitHub の定時実行は遅れたり間引かれたりするので、1回の実行の中で5分ごとにくり返す。
 # 実行中に次の定時が来たら待ち行列に入り、前の実行が終わると続きから動く。
 on:
-  schedule:
-    - cron: '50 22 * * *'      # JST 7:50
-    - cron: '20 0-12 * * *'    # JST 9:20〜21:20 毎時（止まっていたときの再開用）
+  # 2026-12-08 奥ちゃんの指示で自動実行を停止（GitHub Actions の無料枠 $12 を使い切ったため。ボートレースが今月 $31 使っていた）。
+  # 再開するときは、下の schedule: と2行を元に戻す（# を外す）。手で動かすなら Actions の「Run workflow」。
+  # schedule:
+  #   - cron: '50 22 * * *'      # JST 7:50
+  #   - cron: '20 0-12 * * *'    # JST 9:20〜21:20 毎時（止まっていたときの再開用）
   workflow_dispatch:
 permissions:
   contents: write
