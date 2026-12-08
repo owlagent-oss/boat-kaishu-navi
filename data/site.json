@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "12/08 09:25",
+ "updated": "12/08 09:30",
  "races": [
   {
    "jcd": "14",
@@ -963,7 +963,7 @@
    "race_type": "みくにあさズ",
    "wind_m": 2,
    "wave_cm": 2,
-   "fetched": "09:25",
+   "fetched": "09:30",
    "boats": [
     {
      "waku": 1,
@@ -990,8 +990,8 @@
      "name": "岩崎正哉",
      "cls": "A2",
      "prob": 0.128,
-     "odds": 5.6,
-     "ev": 0.717,
+     "odds": 4.0,
+     "ev": 0.512,
      "exhibit": 6.74,
      "tag": ""
     },
@@ -1023,6 +1023,80 @@
      "odds": 0.0,
      "ev": 0.0,
      "exhibit": 6.72,
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "jcd": "14",
+   "place": "鳴門",
+   "rno": 4,
+   "t3": [],
+   "sets": [],
+   "deadline": "09:53",
+   "race_type": "一般",
+   "wind_m": 2,
+   "wave_cm": 2,
+   "fetched": "09:30",
+   "boats": [
+    {
+     "waku": 1,
+     "name": "佐藤永梧",
+     "cls": "B1",
+     "prob": 0.329,
+     "odds": 1.0,
+     "ev": 0.329,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 2,
+     "name": "星栄爾",
+     "cls": "B1",
+     "prob": 0.0943,
+     "odds": 7.5,
+     "ev": 0.707,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 3,
+     "name": "大庭元明",
+     "cls": "B1",
+     "prob": 0.1205,
+     "odds": 3.7,
+     "ev": 0.446,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 4,
+     "name": "野間大樹",
+     "cls": "A2",
+     "prob": 0.1324,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 5,
+     "name": "中島友和",
+     "cls": "B1",
+     "prob": 0.0781,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
+     "tag": ""
+    },
+    {
+     "waku": 6,
+     "name": "中嶋健一",
+     "cls": "A2",
+     "prob": 0.2457,
+     "odds": 0.0,
+     "ev": 0.0,
+     "exhibit": null,
      "tag": ""
     }
    ]
