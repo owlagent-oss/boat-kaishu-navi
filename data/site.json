@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "12/08 09:30",
+ "updated": "12/08 09:35",
  "races": [
   {
    "jcd": "14",
@@ -963,67 +963,85 @@
    "race_type": "みくにあさズ",
    "wind_m": 2,
    "wave_cm": 2,
-   "fetched": "09:30",
+   "fetched": "09:35",
    "boats": [
     {
      "waku": 1,
      "name": "細川裕子",
      "cls": "A1",
      "prob": 0.5827,
-     "odds": 1.0,
-     "ev": 0.583,
+     "odds": 1.9,
+     "ev": 1.107,
      "exhibit": 6.77,
-     "tag": ""
+     "tag": "sub",
+     "mp": 0.526,
+     "mev": 1.025,
+     "mkt": false
     },
     {
      "waku": 2,
      "name": "関口智久",
      "cls": "B1",
      "prob": 0.1593,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 6.7,
+     "ev": 1.067,
      "exhibit": 6.71,
-     "tag": ""
+     "tag": "sub",
+     "mp": 0.1226,
+     "mev": 0.842,
+     "mkt": false
     },
     {
      "waku": 3,
      "name": "岩崎正哉",
      "cls": "A2",
      "prob": 0.128,
-     "odds": 4.0,
-     "ev": 0.512,
+     "odds": 3.0,
+     "ev": 0.384,
      "exhibit": 6.74,
-     "tag": ""
+     "tag": "",
+     "mp": 0.1975,
+     "mev": 0.607,
+     "mkt": false
     },
     {
      "waku": 4,
      "name": "新井英孝",
      "cls": "B1",
      "prob": 0.0491,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 6.7,
+     "ev": 0.329,
      "exhibit": 6.74,
-     "tag": ""
+     "tag": "",
+     "mp": 0.0452,
+     "mev": 0.31,
+     "mkt": false
     },
     {
      "waku": 5,
      "name": "原豊土",
      "cls": "B1",
      "prob": 0.0743,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 6.7,
+     "ev": 0.498,
      "exhibit": 6.73,
-     "tag": ""
+     "tag": "",
+     "mp": 0.0953,
+     "mev": 0.655,
+     "mkt": false
     },
     {
      "waku": 6,
      "name": "鳥本智史",
      "cls": "B2",
      "prob": 0.0065,
-     "odds": 0.0,
-     "ev": 0.0,
+     "odds": 16.8,
+     "ev": 0.11,
      "exhibit": 6.72,
-     "tag": ""
+     "tag": "",
+     "mp": 0.0135,
+     "mev": 0.232,
+     "mkt": false
     }
    ]
   },
@@ -1037,7 +1055,7 @@
    "race_type": "一般",
    "wind_m": 2,
    "wave_cm": 2,
-   "fetched": "09:30",
+   "fetched": "09:35",
    "boats": [
     {
      "waku": 1,
